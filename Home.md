@@ -1,4 +1,5 @@
 # Welcome to the stockintake_telegrambot wiki!
+This wiki was created to provide more transparency to users on the inner workings of the bot as well as provide a reference on the various functions of the bot.
 
 ## Main Concept of bot
 This bot was conceived from the need of a convenient way to manage an inventory. 
@@ -8,6 +9,15 @@ This was created with the intention to replace the current way of inventory mana
 Hence, the introduction of a telegram bot is aimed to provide more value to this user group by removing reliance on the user to perform these inventory management tasks and as a result improve the accountability, accuracy and consistency of the management of the inventory.
 
 How the bot achieves this is elaborated upon in this wiki.
+
+## How is the concept of a system implemented
+The main python library I use to develop this bot is the python-telegram-bot library and at the core of how 'systems' are handled in this bot is the concept of 'Conversations'.
+
+A 'Conversation' in the context of the bot is similar to its meaning in the literal sense. When we want to converse with someone, there is a central topic that most of the chatter is revolving around. 
+
+For example, I go to a local bakery and have a conversation with the baker about wanting to purchase bread. The main focus and what initiated the conversation is the topic of "Wanting to buy bread". The chatter that follows will then be something along the lines of "What bread is being requested?", "How much bread is being requested?" and "How expensive is each piece of bread?". Within this conversation, the baker is trying to obtain information from me to fulfil the ultimate goal of the conversation and bring it to a close. This is in essence what the bot does and you can think of it such that the bot is the baker and the user is myself.
+
+To be more precise, if an admin wants to register a user, the admin starts a conversation with the bot through the use of a menu. This places the chat between the user and the bot in a conversation state about registration and the bot starts to prompt the user on key information it has to obtain. 
 
 ## Registration System
 The are three main groups of users in the context of this bot.
